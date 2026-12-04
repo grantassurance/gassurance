@@ -1,0 +1,231 @@
+---
+layout: base.njk
+title: "EUDR Geolocation Files: Failed Uploads, False Alerts and Missing Plots | Grant Assurance"
+description: "From 30 December 2026 an EU operator answers for every plot polygon its suppliers send. How to fix files that will not load, explain platform alerts and build missing plot files."
+ogTitle: "EUDR Geolocation Files: Failed Uploads, False Alerts and Missing Plots | Grant Assurance"
+ogDescription: "From 30 December 2026 an EU operator answers for every plot polygon its suppliers send. How to fix files that will not load, explain platform alerts and build missing plot files."
+css: "article"
+permalink: "/geolocation/eudr-geolocation-files/"
+navActive: "geolocation"
+ogType: "article"
+---
+<!-- ARTICLE HEADER -->
+<div class="article-header">
+  <div class="article-header-inner">
+    <div class="article-meta">
+      <span class="article-category">GIS</span>
+      <span class="article-date">December 2026</span>
+      <span class="byline-dot"></span>
+      <span class="article-read-time">9 min read</span>
+    </div>
+    <h1 class="article-title">EUDR Geolocation Files: <em>Failed Uploads, False Alerts and Missing Plots</em></h1>
+    <p class="article-standfirst">From 30 December 2026 an EU operator needs a plot file behind every product it places on the market, and it answers for the accuracy of files its suppliers drew. Three problems recur: files that will not load, platform alerts on plots where nothing was cleared, and supply chains with no plot file at all.</p>
+    <div class="article-byline">
+      <strong>Adam Grant</strong>
+      <span class="byline-dot"></span>
+      <span>Grant Assurance</span>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE BODY -->
+<div class="article-body">
+  <div class="article-container">
+
+    <a href="/insights/" class="back-link">← Back to Insights</a>
+
+    <!-- KEY POINTS BOX -->
+    <div class="key-points">
+      <p class="key-points-label">Key points</p>
+      <ul>
+        <li>Large and medium operators must hold the geolocation of every plot of land from 30 December 2026. A plot above four hectares needs a polygon</li>
+        <li>The operator is responsible for the accuracy of the polygon, including one the producer supplied</li>
+        <li>In the alert assessments completed to date, 76 per cent of the distinct plots were selective harvests and none was deforestation or forest degradation as the Regulation defines them</li>
+        <li>Defra's proposal for Great Britain would have businesses hold broadly the same information</li>
+      </ul>
+    </div>
+
+    <div class="article-content">
+
+      <p>Regulation (EU) 2023/1115 applies to large and medium operators from 30 December 2026 (Article 38(2), as amended by Regulation (EU) 2025/2650). From that date an operator placing wood, rubber, palm oil, soy, cocoa or coffee products on the EU market must hold the geolocation of every plot of land where the commodity was produced. For cattle products the geolocation is of every establishment where the animals were kept (Article 9(1)(d)). Micro and small operators established by 31 December 2024 follow on 30 June 2027, except for the timber products that the EU Timber Regulation already covered (Article 38(3)). Our <a href="/eudr/eudr-deadlines/">EUDR deadlines</a> article sets out every date.</p>
+
+      <p>Geolocation means latitude and longitude coordinates to at least six decimal places. A plot of more than four hectares needs a polygon with enough points to describe its perimeter (Article 2(28)). The operator is responsible for the accuracy of that polygon and must be able to prove it is correct, including where the producer supplied it (Commission FAQ 1.11 and 1.12).</p>
+
+      <p>UK businesses that place these products on the EU or Northern Ireland market have to comply (GOV.UK, The UK's approach to deforestation regulations). Few compliance teams have handled a GIS file, and few forest operations have been asked for one in this form. We work on the three problems that follow from that.</p>
+
+      <h2>Files that fail</h2>
+
+      <p>A supplier's file arrives in whatever form the forest operation's own mapping system produces. These are the faults we see most often:</p>
+
+      <ul>
+        <li>A wrong coordinate system</li>
+        <li>Duplicated polygons</li>
+        <li>Polygons nested inside other polygons</li>
+        <li>Unclosed boundaries</li>
+        <li>Polygons with holes</li>
+        <li>Missing plot references</li>
+        <li>A single village point supplied in place of a concession boundary</li>
+      </ul>
+
+      <p>The EU Information System rejects some of these faults. Compliance platforms reject others and add limits of their own. Some platforms cap the area of a plot, although the Regulation sets no maximum (Commission FAQ 1.7).</p>
+
+      <p>We repair most supplier files for upload and log every change. The log lets the operator show a competent authority how the supplier's data became the submitted data. Where a file holds no usable boundary, such as a single point or an unclosed line, we return it with a written request that the operator can forward, telling the supplier what to resend.</p>
+
+      <p>The repair is to the structure of the file. We do not redraw a supplier's boundary. An overlap between plots, or a plot that falls outside the licence line, goes back to the supplier as a question.</p>
+
+      <h2>Alerts without clearing</h2>
+
+      <p>An operator loads its suppliers' plots into a compliance platform and sets a deforestation threshold, often at zero. The platform then marks plot references as exceeding the threshold. The compliance team can see no clearing on those plots and holds no evidence on which to decide.</p>
+
+      <p>The alert and the Regulation measure different things. A satellite model detects change in the canopy. Article 2(3) defines deforestation as the conversion of forest to agricultural use. Article 2(7) defines forest degradation as the conversion of primary or naturally regenerating forest into plantation forest or other wooded land, or of primary forest into planted forest. A licensed selective harvest opens roads, skid trails and felling gaps. A platform set to a zero threshold flags them, and the land is still natural forest.</p>
+
+      <p>Every alert is assessed in the same sequence. The duplicates come out first: suppliers often declare the same forest blocks under several references, so the list of alerts is longer than the list of distinct plots. For each remaining plot we measure the flagged area and lay it over the concession licence boundary and the supplier's harvest block maps.</p>
+
+      <p>Each plot is then checked against five independent datasets derived from satellite records:</p>
+
+      <ul>
+        <li>The EU map of forest cover in 2020</li>
+        <li>Radar disturbance alerts, which record change through cloud</li>
+        <li>The annual global record of tree cover loss</li>
+        <li>The change history of tropical moist forest</li>
+        <li>Maps of agriculture established after 2020</li>
+      </ul>
+
+      <p>The last check is visual. We compare optical satellite imagery at 10 m resolution from the months either side of the cut-off date of 31 December 2020 with imagery from the period of the flagged change.</p>
+
+      <p>Each plot receives a dated evidence file that records one of four outcomes.</p>
+
+      <div class="table-wrap">
+      <table class="wrap-first">
+        <thead>
+          <tr><th>Outcome</th><th>What the evidence shows</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Selective harvest confirmed</td><td>Harvest roads and skid trails opened after the cut-off date, with forest canopy standing between them</td></tr>
+          <tr><td>Selective harvest confirmed, intensity to raise with the supplier</td><td>The same pattern at a trail density the supplier should account for against its harvest plan</td></tr>
+          <tr><td>No change since the cut-off date</td><td>The flag covers log landings and tracks already present in 2020, or loss too small for imagery to confirm</td></tr>
+          <tr><td>No change, plot boundary to correct</td><td>The polygon is a sliver or corridor along a block boundary and is returned to the supplier as a file fault</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h3>Results to date</h3>
+
+      <p>In the alert assessments completed to date, 38 per cent of the alerts repeated a plot already on the list. Of the distinct plots, 76 per cent were selective harvests, 10 per cent showed no change since 2020 and 14 per cent were faults in the supplier files. None was deforestation or forest degradation as the Regulation defines them.</p>
+
+      <p>The assessments covered natural forest concessions in the tropics. We expect a similar pattern wherever an operator sources from managed natural forest and sets a low threshold: a long list of alerts, most of them selective harvests, and no evidence on file to show it.</p>
+
+      <p>The flagged area alone can mislead. On one plot the platform flagged almost a third of the area, most of it as a single patch, which could have been a clearing. The imagery shows closed canopy before the cut-off date and, after the harvest, a dense network of haul roads, skid trails and landings with canopy standing between them. The assessment concluded that the plot was selectively harvested at heavy intensity, and the supplier was asked for the annual block map, the harvest record and the reduced impact logging plan.</p>
+
+      <figure class="article-figure">
+        <img src="/images/geolocation-alert-before-after.webp" alt="Two satellite images of the same forest. On 6 November 2020 the canopy is closed. On 27 August 2025 a network of pale logging roads and skid trails runs through standing forest." width="1026" height="814" loading="lazy">
+        <figcaption>Figure 1. Part of a flagged plot in a natural forest concession, before the cut-off date and after harvest. The roads and skid trails are new, and the forest canopy between them is standing. Optical satellite imagery at 10 m resolution. Contains modified Copernicus Sentinel data 2020 and 2025.</figcaption>
+      </figure>
+
+      <p>With the evidence files on record, the operator can keep its threshold where it is, answer each alert and raise a short list of plots with its suppliers. Where an alert is genuine, the evidence file records deforestation or degradation with the area and dates, and the operator is told that the plot cannot support a due diligence statement.</p>
+
+      <h2>Plots without geolocation</h2>
+
+      <p>Some supply chains can trace material to the forest and document how the land is managed, and still hold no geolocation file. The supplier has a licence decree, harvest block maps, land ownership records or county-level sourcing data. An operator that cannot collect the geolocation of every plot should not place the product on the market (Commission FAQ 1.19).</p>
+
+      <p>Where the documents identify the land, we build the file. The source is one of four things: the coordinate schedule in a licence, a georeferenced licence or block map, a land ownership map, or forest cover within a documented sourcing area. We produce the GeoJSON file, mark each boundary as constructed, cite the source document in the file, and ask the supplier to confirm the boundary in writing before the operator uses it.</p>
+
+      <figure class="article-figure">
+        <img src="/images/geolocation-sourcing-area-plots.webp" alt="Two map panels. The left shows a sourcing area supplied as one plain outline. The right shows the same area filled with separate forest plots of four hectares or more." width="1600" height="651" loading="lazy">
+        <figcaption>Figure 2. Part of a sourcing area that a supplier declared as a single outline, and the forest plots built from the 2020 map of forest cover. The file marks every plot as derived.</figcaption>
+      </figure>
+
+      <p>The same method applies to a forest or plantation estate declared as one polygon that is too large for a platform. We divide the estate along its ownership or compartment boundaries, so that each new plot is a management unit with its own harvest date. A split on an arbitrary grid meets the platform limit and produces plots that match nothing on the ground.</p>
+
+      <figure class="article-figure">
+        <img src="/images/geolocation-estate-split.webp" alt="Two map panels. The left shows a plantation estate as a single outline. The right shows the same estate divided into four plots along its block boundaries." width="1600" height="716" loading="lazy">
+        <figcaption>Figure 3. A plantation estate plot above the platform's area limit, divided into four plots along the estate's block and ownership boundaries.</figcaption>
+      </figure>
+
+      <p>Where the documents do not identify the land, we do not draw a polygon. The operator receives a written request for the supplier that states what is missing.</p>
+
+      <h2>Suppliers and manufacturers</h2>
+
+      <p>A manufacturer that sells to several buyers in the EU and the UK receives the same request from each of them. One checked file with consistent plot references answers all of those requests. We check and repair files for manufacturers and forest operations directly. We also write supplier guidance in plain terms for staff with no GIS background, with a checklist and a sample file, and brief suppliers on the faults found in their files.</p>
+
+      <h2>Great Britain next</h2>
+
+      <p>Defra opened a consultation on 11 November 2026 on due diligence regulations for timber and forest risk commodities in Great Britain. The government states that businesses with an annual turnover above £1 million that use these commodities would collect geolocation data about the origin of their products, that the information they must hold would be broadly the same as for an EUDR due diligence statement, and that it expects legislation in 2027 (GOV.UK, The UK's approach to deforestation regulations). If the regulations follow the proposal, a business that sells only in Great Britain will need the same plot files that EU operators need now. Our article on the <a href="/eudr/uk-deforestation-rules-2026/">UK deforestation rules</a> sets out the proposal.</p>
+
+      <h2>Questions from UK businesses</h2>
+
+      <h3>What is geolocation under the EUDR?</h3>
+
+      <p>It is the latitude and longitude of every plot of land where the commodity was produced, given to at least six decimal places. A plot of more than four hectares needs a polygon that describes its perimeter. A smaller plot can be given as a single point (Regulation (EU) 2023/1115, Articles 2(28) and 9(1)(d)).</p>
+
+      <h3>We export from the UK and our EU customer imports the goods. Who needs the plot file?</h3>
+
+      <p>The operator is the business that places the product on the EU market (Article 2(15)), and the operator must hold the geolocation of every plot (Article 9(1)(d)). Where a business established outside the EU places the product on the market, the first business established in the EU that makes it available is also deemed an operator (Article 7, Commission FAQ 3.7). In both cases the file has to reach the EU business that submits a due diligence statement, so a UK exporter needs the file from its own supplier before the goods ship.</p>
+
+      <h3>Do goods moving to Northern Ireland need geolocation?</h3>
+
+      <p>Yes. The EUDR applies in Northern Ireland (GOV.UK, The UK's approach to deforestation regulations). Defra's guidance for Northern Ireland tells an operator to collect the geolocation of all plots where the commodities in the product were produced, as latitude and longitude to six decimal places (GOV.UK, Moving, exporting or placing deforestation-free products on the market in Northern Ireland).</p>
+
+      <h3>What format should we ask a supplier for?</h3>
+
+      <p>The EU Information System accepts GeoJSON files in the WGS 84 coordinate system, EPSG:4326 (Commission FAQ 7.8). Shapefiles, KML files and PDF maps have to be converted first. Each plot is one closed polygon that appears once in the file.</p>
+
+      <h3>What counts as a plot?</h3>
+
+      <p>The Regulation defines a plot of land as land within a single real-estate property, with conditions homogeneous enough to assess the risk of deforestation and forest degradation on it (Article 2(27)). In a forest that is the unit used to plan and record harvesting: the cutting block in a natural forest, the compartment or stand in a plantation. Each polygon describes one plot, and a polygon cannot outline a wider area where only some parts were harvested (Commission FAQ 1.14).</p>
+
+      <h3>What should the supplier send with the file?</h3>
+
+      <p>Each plot needs the date or period of harvest, which for timber is the duration of the harvesting operation (Article 9(1)(d), Commission FAQ 1.25). The file should also carry a plot reference, the producer's name, the country and the plot area. We also ask for three documents: the right to harvest, a map of the forest, and an invoice or delivery note that links the forest to the supplier.</p>
+
+      <h3>How do we check a supplier's file before we pass it to our customer?</h3>
+
+      <p>Open it in a free mapping tool and confirm that the plots sit on the forest. Then check that no polygon is repeated, that no two plots overlap, and that every plot has its own reference. A plot that appears in the wrong country or in the sea usually has the wrong coordinate system or its coordinates reversed.</p>
+
+      <h3>Does a platform alert mean the plot fails?</h3>
+
+      <p>No. An alert records a change in tree cover. A plot fails where deforestation or forest degradation, as Articles 2(3) and 2(7) define them, took place after 31 December 2020, and Article 9(1)(d) then disqualifies every product from that plot. Each alert has to be assessed against those definitions and the assessment kept on file.</p>
+
+      <div class="article-rule"></div>
+
+      <h2>How Grant Assurance can help</h2>
+
+      <p>We offer the following geolocation services to operators, traders and suppliers:</p>
+
+      <ul>
+        <li>File diagnostic and repair, with a change log for every file</li>
+        <li>Screening of plots against satellite records before they are uploaded to a platform</li>
+        <li>Alert assessment, with an evidence file for each flagged plot</li>
+        <li>Construction of geolocation files from licence, block and land ownership records</li>
+        <li>Division of oversized plots along management boundaries</li>
+        <li>Supplier guidance documents and supplier briefings</li>
+      </ul>
+
+      <p>We do not submit due diligence statements, and responsibility for the statement stays with the operator.</p>
+
+      <p>To test the service, send us a supplier file as received and one platform alert. We return a diagnostic on the file and an evidence file on the alert. <a href="/#contact">Get in touch</a>.</p>
+
+      <h2>References</h2>
+
+      <ul class="references">
+        <li>Regulation (EU) 2023/1115 of 31 May 2023 on deforestation-free products, Articles 2(3), 2(7), 2(13), 2(15), 2(27), 2(28), 7, 9(1)(d) and 38</li>
+        <li>Regulation (EU) 2025/2650 of 23 December 2025 amending Regulation (EU) 2023/1115, date of application 30 December 2026</li>
+        <li>European Commission, Frequently Asked Questions on the EUDR, version 5 with corrigendum of August 2026, FAQs 1.7, 1.11, 1.12, 1.14, 1.19, 1.25, 3.7 and 7.8</li>
+        <li>GOV.UK (Defra), The UK's approach to deforestation regulations, updated 11 November 2026</li>
+        <li>GOV.UK (Defra), Moving, exporting or placing deforestation-free products on the market in Northern Ireland, updated 11 November 2026</li>
+      </ul>
+
+    </div>
+
+    <!-- RELATED SERVICES -->
+    <div class="related-services">
+      <p class="related-label">Related service</p>
+      <h3>Geolocation and GIS Support</h3>
+      <p>Geolocation file checking and repair, plot and concession mapping, and deforestation alert assessment for EUDR due diligence.</p>
+      <a href="/geolocation/" class="btn-outline-green">View service →</a>
+    </div>
+
+    <a href="/insights/" class="back-link">← Back to Insights</a>
+
+  </div>
+</div>

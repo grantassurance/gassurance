@@ -57,6 +57,15 @@
   .article-content tr:has(> td:first-child > strong) > td:first-child { padding-left: 12px; }
   .article-content tr:has(> td:first-child > strong) > td:last-child { padding-right: 12px; }
 
+  /* Figures inside the text: <figure class="article-figure"><img><figcaption></figcaption></figure> */
+  .article-figure { margin: 32px 0; }
+  .article-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); background: var(--white); }
+  .article-figure figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.6; color: var(--ink-mid); }
+  /* A table whose first column holds long text: <table class="wrap-first"> */
+  .article-content table.wrap-first td:first-child { white-space: normal; width: 36%; }
+  /* Reference list: smaller text */
+  .article-content ul.references li { font-size: 14.5px; line-height: 1.6; color: var(--ink-mid); }
+
   .pull-quote { margin: 40px 0; padding: 32px 0; border-top: 1px solid var(--teal-rule); border-bottom: 1px solid var(--teal-rule); }
   .article-content .pull-quote p, .pull-quote p { font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1.5; color: var(--deep); margin-bottom: 0; }
   .article-rule { height: 1px; margin: 56px 0 8px; background: var(--hairline); }
@@ -107,6 +116,7 @@
     .article-content td, .article-content tr:has(> td:first-child > strong) > td { padding: 0; border: 0; font-size: 15px; white-space: normal; }
     .article-content td + td { margin-top: 6px; }
     .article-content td:first-child { font-weight: 600; color: var(--deep); }
+    .article-content table.wrap-first td:first-child { width: auto; }
     .article-content td:empty { display: none; }
     .article-content td[data-label] { margin-top: 10px; font-size: 14.5px; color: var(--ink-mid); }
     .article-content td[data-label]::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); }
